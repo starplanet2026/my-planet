@@ -262,6 +262,9 @@ export function DictationQuickReviewPage({ task, subject, childId }: Props) {
                 <div className="font-bold text-slate-800 leading-tight text-[21px] break-all whitespace-normal">
                   {prompt}
                 </div>
+                {subject === 'english' && w.part_of_speech && (
+                  <div className="text-xs text-slate-400 mt-0.5">{w.part_of_speech}</div>
+                )}
                 {isExpanded && (
                   <div className="text-blue-600 font-extrabold leading-tight mt-1 text-[18px] break-all whitespace-normal border-t border-blue-100 pt-1">
                     {w.answer}
